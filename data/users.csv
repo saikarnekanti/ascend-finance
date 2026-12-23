@@ -1,0 +1,5 @@
+user_id,display_name,email,role,assigned_firms,can_access_restricted
+controller,Corporate Controller,controller@ascend-example.com,controller,ALL,true
+elena_vance,Elena Vance (Regional Accountant — NE/SE),elena.vance@ascend-example.com,regional_accountant,"NORTHSTAR,CRESTLINE",false
+devon_brooks,Devon Brooks (Regional Accountant — Midwest),devon.brooks@ascend-example.com,regional_accountant,HARBORVIEW,false
+sonia_patel,Sonia Patel (Regional Accountant — West),sonia.patel@ascend-example.com,regional_accountant,APEX,false

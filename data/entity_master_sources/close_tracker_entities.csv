@@ -1,0 +1,4 @@
+tracker_id,firm_display_name,erp_alias,region_label,assigned_accountant,ap_contact_email,confidential_flag,acquired_date
+NS_01,Northstar Advisory,NORTHSTAR-NE,NE,Elena Vance,m.reed@northstar-example.com,N,2024-03-15
+HV_02,Harborview CPA,HARBOR-CPA,Central,Devon Brooks,p.nair@harborview-example.com,N,2024-09-01
+APX_03,Apex Advisory Group,APEX-WEST,West,Sonia Patel,l.chen@apex-example.com,Y,2025-11-10

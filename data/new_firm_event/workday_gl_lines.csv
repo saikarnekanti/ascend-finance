@@ -1,0 +1,10 @@
+journal_line_id,company_code,period,transaction_date,posting_date,account_code,account_name,amount_usd,source_system,source_ref,memo
+WD-4801,CREST-SE,2026-08,08/01/2026,08/01/2026,5200-RENT,Legacy Rent,14000.00,Workday_AP,AP-4801,August Atlanta office rent
+WD-4802,CREST-SE,2026-08,08/10/2026,08/10/2026,5100-TECH,Legacy Tech,4200.00,Workday_AP,AP-4802,August software stack
+WD-4803,CREST-SE,2026-08,08/31/2026,08/31/2026,5000-PAY,Legacy Payroll,88000.00,ADP_Payroll,PAY-4803,August payroll
+WD-4001,CREST-SE,2026-09,09/05/2026,09/05/2026,5100-TECH,Legacy Tech,940.00,Ramp,RMP-4001,Microsoft 365 - Monthly M365 seats
+WD-4002,CREST-SE,2026-09,09/12/2026,09/12/2026,5300-HW,Legacy Hardware,3200.00,Ramp,RMP-4002,Apple Store Business - New partner MacBook Pro workstation
+WD-4003,CREST-SE,2026-09,09/18/2026,09/18/2026,5500-TRVL,Legacy Travel,530.00,Ramp,RMP-4003,Delta Air Lines - Atlanta onboarding kickoff travel
+WD-4010,CREST-SE,2026-09,09/01/2026,09/01/2026,5200-RENT,Legacy Rent,14000.00,Workday_AP,AP-4901,September Atlanta office rent
+WD-4011,CREST-SE,2026-09,09/10/2026,09/10/2026,5100-TECH,Legacy Tech,3500.00,Workday_AP,AP-4902,September practice software
+WD-4012,CREST-SE,2026-09,09/30/2026,09/30/2026,5000-PAY,Legacy Payroll,89000.00,ADP_Payroll,PAY-4903,September payroll

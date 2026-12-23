@@ -1,0 +1,31 @@
+firm_id: CRESTLINE
+legal_name: Crestline Tax Partners LLP
+workday_code: CREST-SE
+ramp_entity_name: Crestline Tax Partners
+tracker_id: CL_04
+region: Southeast
+close_owner_name: Elena Vance
+close_owner_email: elena.vance@ascend-example.com
+billing_contact_name: Hannah Ortiz
+billing_contact_email: h.ortiz@crestline-example.com
+sensitivity_tier: standard
+date_format: "%m/%d/%Y"
+account_mapping:
+  5100-TECH:
+    canonical_code: 6200-SOFTWARE
+    canonical_name: Software & Subscriptions
+  5200-RENT:
+    canonical_code: 6100-RENT
+    canonical_name: Office Rent
+  5300-HW:
+    canonical_code: 6300-OFFICE
+    canonical_name: Office & Supplies
+  5400-PROF:
+    canonical_code: 6400-PROFESSIONAL_FEES
+    canonical_name: Professional Fees
+  5500-TRVL:
+    canonical_code: 6500-TRAVEL
+    canonical_name: Travel & Meals
+  5000-PAY:
+    canonical_code: 6000-PAYROLL
+    canonical_name: Salaries & Wages

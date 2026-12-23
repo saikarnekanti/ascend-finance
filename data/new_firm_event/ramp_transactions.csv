@@ -1,0 +1,6 @@
+transaction_id,entity_name,transaction_date,merchant_name,amount_usd,cardholder_name,ramp_category,worktag,po_number,memo,sync_status,workday_je_id
+RMP-4001,Crestline Tax Partners,09/05/2026,Microsoft 365,940.00,Hannah Ortiz,Software,OPS-SE,PO-401,Monthly M365 seats,synced,WD-4001
+RMP-4002,Crestline Tax Partners,09/12/2026,Apple Store Business,3200.00,Hannah Ortiz,IT Equipment,IT-SE,PO-402,New partner MacBook Pro workstation,synced,WD-4002
+RMP-4003,Crestline Tax Partners,09/18/2026,Delta Air Lines,530.00,Hannah Ortiz,Travel,TAX-SE,,Atlanta onboarding kickoff travel,synced,WD-4003
+RMP-4004,Crestline Tax Partners,09/24/2026,Slack Technologies,490.00,Hannah Ortiz,Software,OPS-SE,,Monthly Slack workspace,unsynced,
+RMP-4005,Crestline Tax Partners,09/27/2026,Crestline Deal Advisors,5200.00,Hannah Ortiz,Legal,MA-SE,PO-405,Acquisition closing working capital review,unsynced,

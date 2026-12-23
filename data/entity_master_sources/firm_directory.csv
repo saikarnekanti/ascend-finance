@@ -1,0 +1,4 @@
+entity_code,legal_name,workday_code,ramp_entity_name,region,close_owner_name,close_owner_email,billing_contact_name,billing_contact_email,sensitivity_tier,status
+NORTHSTAR,Northstar Advisory LLP,NORTHSTAR-NE,Northstar Advisory,Northeast,Elena Vance,elena.vance@ascend-example.com,Marcus Reed,m.reed@northstar-example.com,standard,active
+HARBORVIEW,Harborview CPA LLP,HARBOR-CPA,Harborview CPA LLP,Midwest,Devon Brooks,devon.brooks@ascend-example.com,Priya Nair,p.nair@harborview-example.com,standard,active
+APEX,Apex Advisory Group LLC,APEX-WEST,Apex Advisory,West,Sonia Patel,sonia.patel@ascend-example.com,Liam Chen,l.chen@apex-example.com,restricted,active
